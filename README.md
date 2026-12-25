@@ -1,10 +1,43 @@
 # Phoneway Download Manager 1.5.0
 
-PHONEWAY TECHNICAL INSTITUTE | Windows 10 x64, Windows 11 x64, and later Windows | Portable local development build
+**Free Windows download manager for HTTP and HTTPS files, resume, SHA-256 checks, and queues.**
 
-Free native Windows x64 download manager. Download the portable EXE from [GitHub Releases](https://github.com/Phoneway/download-manager/releases/latest). No installer and no administrator rights.
+Phoneway Download Manager is a native Windows x64 app from Phoneway Technical Institute. Add a direct file URL, pause or resume transfers, and verify completed downloads from a portable EXE.
 
-![Phoneway Download Manager](docs/screenshots/app.png)
+[Download Download Manager EXE](https://github.com/Phoneway/download-manager/releases/latest) · [All Phoneway tools](https://github.com/Phoneway/phoneway-open-source) · [MIT License](LICENSE)
+
+![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-0078D4?logo=windows&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-20%20Win32-00599C?logo=cplusplus&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-2ea44f)
+![Release](https://img.shields.io/github/v/release/Phoneway/download-manager)
+
+![Phoneway Download Manager Windows transfer library](docs/screenshots/app.png)
+
+## Features
+
+- Direct HTTP and HTTPS downloads
+- Pause, resume, retry, schedule, and category folders
+- SHA-256 verification and protected local queue
+- Parallel jobs and multi-connection transfers when the server supports them
+- Dark theme and Light toggle
+- Portable EXE for Windows 10 x64, Windows 11 x64, and later Windows
+
+## Download
+
+Get `PhonewayDownloadManager.exe` from [GitHub Releases](https://github.com/Phoneway/download-manager/releases/latest).
+
+## FAQ
+
+**Does it need an installer?** No. The release is a portable Windows EXE.  
+**Can it resume a download?** Yes, when the server supports HTTP Range and a matching validator.  
+**Which Windows versions are supported?** Windows 10 x64, Windows 11 x64, and later Windows.
+
+## Keywords
+
+Windows download manager, free HTTP HTTPS downloader, resume download Windows, SHA-256 download checker, Phoneway Download Manager.
+
+---
+
 
 The dashboard opens with a dark Phoneway transfer library: a category/status sidebar, file-type icons, a native seven-column transfer table and an icon toolbar. Use New transfer or Ctrl+N to focus the direct URL field. Options reveals optional SHA-256, scheduling delay, bandwidth, parallel connections, category folders and completion sound. Scheduler opens those settings with the start delay focused. Select a column heading to order the current displayed rows; the underlying download queue order remains intact. Dynamic progress continues to update. Pause all pauses active and queued jobs; Resume all resumes paused jobs and retains pending schedules. Clear complete removes completed session rows while preserving the finished files. Recent history remains available through History. Double-click a transfer for its details. Dark and light modes use the same native controls and transfer engine.
 
